@@ -33,9 +33,7 @@
 <img width="671" height="355" alt="image" src="https://github.com/user-attachments/assets/26830313-3237-4183-94c1-f86505c14bdd" />
 
 
-### Assembling and Soldering  the Tracker
-
-#### If using PowerFilm Solar:
+### Assembling and Soldering the Tracker
 
 PowerFilm (amorphous silicon) panels are high voltage, but low current. When the GPS switches on, or the booster draws a burst, 
 the board briefly wants more current than the panels can deliver. With only the panels feeding it, the input voltage will collapse 
@@ -53,7 +51,34 @@ can wreck the board.
 ### Installing the GPS Antenna
 
 A stub antenna works well. Cut a short piece of magnet wire to 46mm. You can start slightly long, around 48 mm. If satellite count or fix time 
-is poor, trim about 1 mm at a time. The board itself functions as the ground plane, so nothing is needed on the ground pad.
+is poor, trim about 1 mm at a time. The board itself functions as the ground plane, so nothing is needed on the ground pad.  
+<img width="282" height="376" alt="IMG_7243" src="https://github.com/user-attachments/assets/791c2518-6f6f-40c5-b440-9de6a5ce1096" />
+
+### Building the Supercaps and Balancer
+
+This is using two 3V 3.3F super capacitors with two TL431A regulators to balance them and limit them. Basically, you want to wire a reglator
+across each cap, tying the reference and cathode to the positive lead of the cap which is the longer lead and has no stripe. Those are the outermost 
+pins of the regulator. The anode of the regulator gets soldered to the negative lead of the cap, which is shorter and has the stripe. This limits each
+capacitor to 2.5V. The two caps are then soldered together in series, positive to negative, for a total of 5V. This leaves the outer two leads, one positive, 
+one negative to connect to the panels and the input of the tracker.
+
+<img width="240" height="155" alt="schematic" src="https://github.com/user-attachments/assets/a1cd6795-1abc-4973-8779-990ae8ef0740" />  \
+<img width="378" height="504" alt="regulator - cap" src="https://github.com/user-attachments/assets/62a20cd8-f5a5-4ee8-a027-30eea9c514f7" />  \
+<img width="378" height="504" alt="assembled" src="https://github.com/user-attachments/assets/53c7acde-ebc8-4cf8-8369-8706ff04c0c5" /> 
+
+
+### Installing a One-wire Sensor (Temperature Sensor) - _OPTIONAL_
+
+A One-Wire Sensor is a bit of a misnomer because they have three wires. One for supply voltage, one for ground, and ONE WIRE for data.
+The Jawbone board has a series of three pads that work perfectly for this. This example is using a DS18B20 digital temp sensor. I'm still
+experimenting with these and not sure how accurate they are, but they should be more accurate than anything built into the board. One of the
+issues I suspect is that the board actually warms the temperature sensor. Leaving the leads long to keep it away from the board, and making
+it is shaded, should give better results than being close to the board and in direct sunlight. The ground is on the left when looking at
+the flat side, the source is on the right and data is the center pin. For these to work, they also need a 4.7K resistor soldered between the 
+source and data pins.
+
+<img width="378" height="584" alt="temp sensor" src="https://github.com/user-attachments/assets/73ac6dda-7aa1-4d9a-8648-e08526b02e94" />
+
 
 ### Assembling and Soldering Solar Cells
 
@@ -76,18 +101,7 @@ This configuration was based on designs developed by BrianB (N6CVO). It uses 	Po
 panels are wired in parallel. There are no blocking diodes.
 
 
-### Building the Supercaps and Balancer
 
-This is using two 3V 3.3F super capacitors with two TL431A regulators to balance them and limit them. Basically, you want to wire a reglator
-across each cap, tying the reference and cathode to the positive lead of the cap which is the longer lead and has no stripe. Those are the outermost 
-pins of the regulator. The anode of the regulator gets soldered to the negative lead of the cap, which is shorter and has the stripe. This limits each
-capacitor to 2.5V. The two caps are then soldered together in series, positive to negative, for a total of 5V. This leaves the outer two leads, one positive, 
-one negative to connect to the panels and the input of the tracker.
-
-
-<img width="240" height="155" alt="image" src="https://github.com/user-attachments/assets/a1cd6795-1abc-4973-8779-990ae8ef0740" />  \
-<img width="378" height="504" alt="IMG_7183" src="https://github.com/user-attachments/assets/62a20cd8-f5a5-4ee8-a027-30eea9c514f7" />  \
-<img width="378" height="504" alt="IMG_7187" src="https://github.com/user-attachments/assets/53c7acde-ebc8-4cf8-8369-8706ff04c0c5" />  \
 
 
 
@@ -112,12 +126,4 @@ one negative to connect to the panels and the input of the tracker.
 ### Fill the Balloon to the Target Lift
 
 
-### Installing a One-wire Sensor (Temperature Sensor)
 
-A One-Wire Sensor is a bit of a misnomer because they have three wires. One for supply voltage, one for ground, and ONE WIRE for data.
-The Jawbone board has a series of three pads that work perfectly for this. This example is using a DS18B20 digital temp sensor. I'm still
-experimenting with these and not sure how accurate they are, but they should be more accurate than anything built into the board. One of the
-issues I suspect is that the board actually warms the temperature sensor. Leaving the leads long to keep it away from the board, and making
-it is shaded, should give better results than being close to the board and in direct sunlight. The ground is on the left when looking at
-the flat side, the source is on the right and data is the center pin. For these to work, they also need a 4.7K resistor soldered between the 
-source and data pins.
