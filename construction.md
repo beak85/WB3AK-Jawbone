@@ -122,14 +122,15 @@ facing directly enough to the sun if (when) they spin. They also require more pa
 I have been flying PowerFilm configurations with my students because they are rugged and don't require great soldering skills. Some of my students
 have risen to the challenge and are trying crystalline cells.
 
-This configuration was based on designs developed by BrianB (N6CVO). It uses 	PowerFilm MPT3.6-150 panels, folded over a 1mm carbon fiber rod. The 
-panels are wired in parallel. There are no blocking diodes. This is using some small drink stirrers (straws) taped on the bottom edges. I believe you could
-use these same stirrers as the top of the tent in place of the carbon fiber rod too.
+This configuration was based on designs developed by BrianB (N6CVO). I has been extremely reliable for us, even at low solar angles. It uses 	
+PowerFilm MPT3.6-150 panels, folded over a 1mm carbon fiber rod. The panels are wired in parallel. There are no blocking diodes. This is using 
+some small drink stirrers (straws) taped on the bottom edges. I believe you could use these same stirrers as the top of the tent in place of the 
+carbon fiber rod too.
 
 <img width="482" height="300" alt="assembled" src="https://github.com/user-attachments/assets/98993cf2-2b13-4454-8b15-32a2c0b31dfa" />
 
-- Use small wire to connect the positive buses of the panels together then to the positive side of the board/supercap connection.
-- Use the same wire to connect the negative buses of the panels together then to the negative side of the board/supercap connection.
+- Use small wire to solder the positive buses of the panels together then to the positive side of the board/supercap connection.
+- Use the same wire to solder the negative buses of the panels together then to the negative side of the board/supercap connection.
 
 
 ### Weighing and Calculating Payload and Desired Lift
