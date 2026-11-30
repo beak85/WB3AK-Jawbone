@@ -18,13 +18,13 @@
 
 - Be ready to do these next steps quickly!
   - Plug in the tracker
-  - Click connect in PuTTY immediately
+  - Click 'Open' in PuTTY immediately
   - Start tapping the space bar to interrupt the boot process. 
   - This should bring up the configuration menu:
 
 - Go through each of the settings, even if they appear to be set already
   - Callsign: ?????? (Set to your valid callsign for the band you are using)
-  - U4B Channel: ### (Reserve your channel at https://traquito.github.io/channelmap/)
+  - U4B Channel: ### (Reserve your channel first at https://traquito.github.io/channelmap/)
   - Band: H (20M)
   - Verbocity: 0 
   - Optional debug: 0
@@ -50,7 +50,7 @@ can wreck the board.
 ### Installing the GPS Antenna
 
 A stub antenna works well. Cut a short piece of magnet wire to 46mm. You can start slightly long, around 48 mm. If satellite count or fix time 
-is poor, trim about 1 mm at a time. The board itself functions as the ground plane, so nothing is needed on the ground pad.  
+is poor, trim about 1 mm at a time. I find that 46mm works well. The board itself functions as the ground plane, so nothing is needed on the ground pad.  
 <img width="282" height="376" alt="IMG_7243" src="https://github.com/user-attachments/assets/791c2518-6f6f-40c5-b440-9de6a5ce1096" />
 
 ### Building the Supercaps and Balancer
@@ -124,6 +124,7 @@ use these same stirrers as the top of the tent in place of the carbon fiber rod 
     - Leave some excess wire at the end that will be solder into the board.
   - For the trailing leg of the dipole, make sure to attach it to the platform for strain relief. Don't let it hang by the solder joint.
   - Wind each leg onto a tube (weight the tubes FIRST). The ends get wound on first, leaving some the free end to solder to the board.
+    - I cut a small slit in each end of the tube and wedge the wire/string into the slit to hold it.
 
 <img width="300" height="446" alt="picoballoon_line_diagram" src="https://github.com/user-attachments/assets/eca5536c-9cc3-4671-96a3-e4a9f477ff28" />
 <img width="225" height="446" alt="picoballoon_photo_labeled" src="https://github.com/user-attachments/assets/bf60f7d3-02bc-4d53-b8dc-e02a8e970d07" />
