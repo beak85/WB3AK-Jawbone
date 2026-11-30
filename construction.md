@@ -1,7 +1,7 @@
 # Configuration
 
 ### Installing Firmware
-- Download he pre-compiled firmware (JAWBONE.uf2) from 'build' folder in this repository.
+- Download he pre-compiled firmware (JAWBONE.uf2) from the [build](https://github.com/beak85/WB3AK-Jawbone/tree/main/build) folder in this repository.
 - The first time the tracker is connected to a computer over USB, the RP2040 shows up as a USB thumb drive. Drag and drop JAWBONE.uf2 onto it.
 - The tracker will reboot and show up as a USB device.
   - Open Device Manager in Windows to see which COM port the tracker is using. You will need it in the next step.
