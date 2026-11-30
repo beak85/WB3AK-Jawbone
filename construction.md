@@ -104,17 +104,6 @@ panels are wired in parallel. There are no blocking diodes.
 
 
 
-
-
-### Cutting the Antennas and support lines
-  - Get some carboard tubes to wind your antennas on. Weigh them NOW, while they are empty.
-  - Cut two wires at 17ft each for the 20M band.
-  - Cut a support line from braided, strong fishing line. Make it at least 18ft each, excess can be trimmed later.
-  - The platform should be supported by the fishing line, NOT the antenna wire.
-  - Use small bits of tape to attach the antenna to the support line. Leave some slack at the end to solder into the board.
-  - For the trailing leg of the dipole, make sure to attach it to the platform for strain relief. Don't let it hang by the solder joint.
-  - Wind each leg onto a tube (weight the tubes FIRST). The ends get wound on first, leaving some the free end to solder to the board.
-    
   
 ### Assembling The Payload
 
@@ -127,7 +116,14 @@ is attacked to the back side and the leads are soldered, positive to positive, n
 <img width="300" height="370" alt="IMG_7274" src="https://github.com/user-attachments/assets/ab9ed1de-a6ff-47f5-94de-71118b412f50" />
 
 
-
+### Cutting the Antennas and support lines
+  - Get some carboard tubes to wind your antennas on. Weigh them NOW, while they are empty.
+  - Cut two wires at 17ft each for the 20M band.
+  - Cut a support line from braided, strong fishing line. Make it at least 18ft each, excess can be trimmed later.
+  - The platform should be supported by the fishing line, NOT the antenna wire.
+  - Use small bits of tape to attach the antenna to the support line. Leave some slack at the end to solder into the board.
+  - For the trailing leg of the dipole, make sure to attach it to the platform for strain relief. Don't let it hang by the solder joint.
+  - Wind each leg onto a tube (weight the tubes FIRST). The ends get wound on first, leaving some the free end to solder to the board.
 
 ### Weighing and Calculating Payload and Desired Lift
 
