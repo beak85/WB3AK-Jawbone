@@ -53,6 +53,7 @@ A stub antenna works well. Cut a short piece of magnet wire to 46mm. You can sta
 is poor, trim about 1 mm at a time. I find that 46mm works well. The board itself functions as the ground plane, so nothing is needed on the ground pad.  
 <img width="282" height="376" alt="IMG_7243" src="https://github.com/user-attachments/assets/791c2518-6f6f-40c5-b440-9de6a5ce1096" />
 
+
 ### Building the Supercaps and Balancer
 
 This is using two 3V 3.3F super capacitors with two TL431A regulators to balance them and limit them. Basically, you want to wire a reglator
@@ -64,8 +65,6 @@ one negative to connect to the panels and the input of the tracker.
 <img width="240" height="155" alt="schematic" src="https://github.com/user-attachments/assets/a1cd6795-1abc-4973-8779-990ae8ef0740" />
 <img width="300" height="268" alt="IMG_7183" src="https://github.com/user-attachments/assets/dc4fe654-ebc2-491a-9fe6-71745c53235b" />
 <img width="300" height="296" alt="IMG_7187" src="https://github.com/user-attachments/assets/60abe642-2733-4657-bfcb-853b5c93a218" />
-
-
 
 
 ### Installing a One-wire Sensor (Temperature Sensor) - _OPTIONAL_
@@ -80,6 +79,7 @@ source and data pins.
 
 <img width="378" height="584" alt="temp sensor" src="https://github.com/user-attachments/assets/73ac6dda-7aa1-4d9a-8648-e08526b02e94" />
 
+
 ### Assembling The Payload
 
 I use a small rectangle of foam plate, just larger than the tracker or supercap package. use a strong piece of tape (Tyvek or Kapton), the same width as
@@ -91,7 +91,23 @@ is attacked to the back side and the leads are soldered, positive to positive, n
 <img width="300" height="370" alt="IMG_7274" src="https://github.com/user-attachments/assets/ab9ed1de-a6ff-47f5-94de-71118b412f50" />
 
 
-### Assembling and Soldering Solar Cells
+### Cutting the Antennas and support lines
+  - Get some carboard tubes to wind your antennas on. Weigh them NOW, while they are empty.
+  - Cut two wires at 17ft each for the 20M band.
+  - Cut a support line from braided, strong fishing line. Make it at least 18ft, excess can be trimmed later.
+  - The platform should be supported by the fishing line, NOT the antenna wire.
+  - Use small bits of tape to attach the antenna to the support line.
+    - The antenna should have some slight slack when the line is taut.
+    - Leave some excess wire at the end that will be solder into the board.
+  - For the trailing leg of the dipole, make sure to attach it to the platform for strain relief. Don't let it hang by the solder joint.
+  - Wind each leg onto a tube (weight the tubes FIRST). The ends get wound on first, leaving some the free end to solder to the board.
+    - I cut a small slit in each end of the tube and wedge the wire/string into the slit to hold it.
+
+<img width="300" height="446" alt="picoballoon_line_diagram" src="https://github.com/user-attachments/assets/eca5536c-9cc3-4671-96a3-e4a9f477ff28" />
+<img width="225" height="446" alt="picoballoon_photo_labeled" src="https://github.com/user-attachments/assets/bf60f7d3-02bc-4d53-b8dc-e02a8e970d07" />
+
+
+### Soldering Solar Cells and Final Assembly of the Payload
 
 Solar cell configurations vary widely. The simplest is a flat panel that hangs horizontally. The problem with those is that they require higher
 solar angles (angle of the sun to the earth) before they turn on. Other configurations use paneles that angle towards the horizon or even hang
@@ -112,23 +128,8 @@ use these same stirrers as the top of the tent in place of the carbon fiber rod 
 
 <img width="482" height="300" alt="assembled" src="https://github.com/user-attachments/assets/98993cf2-2b13-4454-8b15-32a2c0b31dfa" />
 
-  
-
-### Cutting the Antennas and support lines
-  - Get some carboard tubes to wind your antennas on. Weigh them NOW, while they are empty.
-  - Cut two wires at 17ft each for the 20M band.
-  - Cut a support line from braided, strong fishing line. Make it at least 18ft, excess can be trimmed later.
-  - The platform should be supported by the fishing line, NOT the antenna wire.
-  - Use small bits of tape to attach the antenna to the support line.
-    - The antenna should have some slight slack when the line is taut.
-    - Leave some excess wire at the end that will be solder into the board.
-  - For the trailing leg of the dipole, make sure to attach it to the platform for strain relief. Don't let it hang by the solder joint.
-  - Wind each leg onto a tube (weight the tubes FIRST). The ends get wound on first, leaving some the free end to solder to the board.
-    - I cut a small slit in each end of the tube and wedge the wire/string into the slit to hold it.
-
-<img width="300" height="446" alt="picoballoon_line_diagram" src="https://github.com/user-attachments/assets/eca5536c-9cc3-4671-96a3-e4a9f477ff28" />
-<img width="225" height="446" alt="picoballoon_photo_labeled" src="https://github.com/user-attachments/assets/bf60f7d3-02bc-4d53-b8dc-e02a8e970d07" />
-
+- Use small wire to connect the positive buses of the panels together then to the positive side of the board/supercap connection.
+- Use the same wire to connect the negative buses of the panels together then to the negative side of the board/supercap connection.
 
 
 ### Weighing and Calculating Payload and Desired Lift
