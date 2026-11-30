@@ -33,7 +33,7 @@
 <img width="671" height="355" alt="image" src="https://github.com/user-attachments/assets/26830313-3237-4183-94c1-f86505c14bdd" />
 
 
-### Assembling and Soldering  the Ttracker
+### Assembling and Soldering  the Tracker
 
 #### If using PowerFilm Solar:
 
@@ -75,8 +75,19 @@ have risen to the challenge and are trying crystalline cells.
 This configuration was based on designs developed by BrianB (N6CVO). It uses 	PowerFilm MPT3.6-150 panels, folded over a 1mm carbon fiber rod. The 
 panels are wired in parallel. There are no blocking diodes.
 
-### Building the Supercap & Regulater
 
+### Building the Supercaps and Balancer
+
+This is using two 3V 3.3F super capacitors with two TL431A regulators to balance them and limit them. Basically, you want to wire a reglator
+across each cap, tying the reference and cathode to the positive lead of the cap which is the longer lead and has no stripe. Those are the outermost 
+pins of the regulator. The anode of the regulator gets soldered to the negative lead of the cap, which is shorter and has the stripe. This limits each
+capacitor to 2.5V. The two caps are then soldered together in series, positive to negative, for a total of 5V. This leaves the outer two leads, one positive, 
+one negative to connect to the panels and the input of the tracker.
+
+
+<img width="240" height="155" alt="image" src="https://github.com/user-attachments/assets/a1cd6795-1abc-4973-8779-990ae8ef0740" />  \
+<img width="378" height="504" alt="IMG_7183" src="https://github.com/user-attachments/assets/62a20cd8-f5a5-4ee8-a027-30eea9c514f7" />  \
+<img width="378" height="504" alt="IMG_7187" src="https://github.com/user-attachments/assets/53c7acde-ebc8-4cf8-8369-8706ff04c0c5" />  \
 
 
 
