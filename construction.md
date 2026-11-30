@@ -70,12 +70,14 @@ facing directly enough to the sun if (when) they spin. They also require more pa
 I have been flying PowerFilm configurations with my students because they are rugged and don't require great soldering skills. Some of my students
 have risen to the challenge and are trying crystalline cells.
 
-#### PowerFilm:
+#### PowerFilm Solar Configuration:
+
+This configuration was based on designs developed by BrianB (N6CVO). It uses 	PowerFilm MPT3.6-150 panels, folded over a 1mm carbon fiber rod. The 
+panels are wired in parallel. There are no blocking diodes.
+
+### Building the Supercap & Regulater
 
 
-#### Crystaline:
-
-### Building the Supercap & Regulater (if used.)
 
 
 ### Cutting the Antennas and support lines
