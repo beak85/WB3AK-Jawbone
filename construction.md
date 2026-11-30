@@ -125,6 +125,11 @@ use these same stirrers as the top of the tent in place of the carbon fiber rod 
   - For the trailing leg of the dipole, make sure to attach it to the platform for strain relief. Don't let it hang by the solder joint.
   - Wind each leg onto a tube (weight the tubes FIRST). The ends get wound on first, leaving some the free end to solder to the board.
 
+<img width="300" height="446" alt="picoballoon_line_diagram" src="https://github.com/user-attachments/assets/eca5536c-9cc3-4671-96a3-e4a9f477ff28" />
+<img width="225" height="446" alt="picoballoon_photo_labeled" src="https://github.com/user-attachments/assets/bf60f7d3-02bc-4d53-b8dc-e02a8e970d07" />
+
+
+
 ### Weighing and Calculating Payload and Desired Lift
 
   - Weigh everything in the payload.
