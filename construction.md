@@ -1,4 +1,3 @@
-
 # Configuration
 
 ### Installing Firmware
@@ -62,9 +61,11 @@ pins of the regulator. The anode of the regulator gets soldered to the negative 
 capacitor to 2.5V. The two caps are then soldered together in series, positive to negative, for a total of 5V. This leaves the outer two leads, one positive, 
 one negative to connect to the panels and the input of the tracker.
 
-<img width="240" height="155" alt="schematic" src="https://github.com/user-attachments/assets/a1cd6795-1abc-4973-8779-990ae8ef0740" />  \
-<img width="378" height="504" alt="regulator - cap" src="https://github.com/user-attachments/assets/62a20cd8-f5a5-4ee8-a027-30eea9c514f7" />  \
-<img width="378" height="504" alt="assembled" src="https://github.com/user-attachments/assets/53c7acde-ebc8-4cf8-8369-8706ff04c0c5" /> 
+<img width="240" height="155" alt="schematic" src="https://github.com/user-attachments/assets/a1cd6795-1abc-4973-8779-990ae8ef0740" />
+<img width="300" height="268" alt="IMG_7183" src="https://github.com/user-attachments/assets/dc4fe654-ebc2-491a-9fe6-71745c53235b" />
+<img width="300" height="296" alt="IMG_7187" src="https://github.com/user-attachments/assets/60abe642-2733-4657-bfcb-853b5c93a218" />
+
+
 
 
 ### Installing a One-wire Sensor (Temperature Sensor) - _OPTIONAL_
