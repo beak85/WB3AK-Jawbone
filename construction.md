@@ -80,6 +80,16 @@ source and data pins.
 
 <img width="378" height="584" alt="temp sensor" src="https://github.com/user-attachments/assets/73ac6dda-7aa1-4d9a-8648-e08526b02e94" />
 
+### Assembling The Payload
+
+I use a small rectangle of foam plate, just larger than the tracker or supercap package. use a strong piece of tape (Tyvek or Kapton), the same width as
+the foam. Adhere tape to one face of the foam and wrap it over the carbon fiber bar and onto the back of the foam. This will be the 'meat'
+of the payload 'sandwich'. The tracker is placed on one side with the long leads of the capacitor poked through the foam. The supercap package
+is attacked to the back side and the leads are soldered, positive to positive, negative to negative.
+
+<img width="300" height="383" alt="IMG_7272" src="https://github.com/user-attachments/assets/ec7d5745-eecf-4fb1-9e8d-37f45f886519" />
+<img width="300" height="370" alt="IMG_7274" src="https://github.com/user-attachments/assets/ab9ed1de-a6ff-47f5-94de-71118b412f50" />
+
 
 ### Assembling and Soldering Solar Cells
 
@@ -96,24 +106,14 @@ facing directly enough to the sun if (when) they spin. They also require more pa
 I have been flying PowerFilm configurations with my students because they are rugged and don't require great soldering skills. Some of my students
 have risen to the challenge and are trying crystalline cells.
 
-#### PowerFilm Solar Configuration:
-
 This configuration was based on designs developed by BrianB (N6CVO). It uses 	PowerFilm MPT3.6-150 panels, folded over a 1mm carbon fiber rod. The 
-panels are wired in parallel. There are no blocking diodes.
+panels are wired in parallel. There are no blocking diodes. This is using some small drink stirrers (straws) taped on the bottom edges. I believe you could
+use these same stirrers as the top of the tent in place of the carbon fiber rod too.
 
-
-
+<img width="482" height="300" alt="assembled" src="https://github.com/user-attachments/assets/98993cf2-2b13-4454-8b15-32a2c0b31dfa" />
 
   
-### Assembling The Payload
 
-I use a small rectangle of foam plate, just larger than the tracker or supercap package. use a strong piece of tape (Tyvek or Kapton), the same width as
-the foam. Adhere tape to one face of the foam and wrap it over the carbon fiber bar and onto the back of the foam. This will be the 'meat'
-of the payload 'sandwich'. The tracker is placed on one side with the long leads of the capacitor poked through the foam. The supercap package
-is attacked to the back side and the leads are soldered, positive to positive, negative to negative.
-
-<img width="300" height="383" alt="IMG_7272" src="https://github.com/user-attachments/assets/ec7d5745-eecf-4fb1-9e8d-37f45f886519" />
-<img width="300" height="370" alt="IMG_7274" src="https://github.com/user-attachments/assets/ab9ed1de-a6ff-47f5-94de-71118b412f50" />
 
 
 ### Cutting the Antennas and support lines
