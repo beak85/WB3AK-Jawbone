@@ -114,14 +114,14 @@ use these same stirrers as the top of the tent in place of the carbon fiber rod 
 
   
 
-
-
 ### Cutting the Antennas and support lines
   - Get some carboard tubes to wind your antennas on. Weigh them NOW, while they are empty.
   - Cut two wires at 17ft each for the 20M band.
-  - Cut a support line from braided, strong fishing line. Make it at least 18ft each, excess can be trimmed later.
+  - Cut a support line from braided, strong fishing line. Make it at least 18ft, excess can be trimmed later.
   - The platform should be supported by the fishing line, NOT the antenna wire.
-  - Use small bits of tape to attach the antenna to the support line. Leave some slack at the end to solder into the board.
+  - Use small bits of tape to attach the antenna to the support line.
+    - The antenna should have some slight slack when the line is taut.
+    - Leave some excess wire at the end that will be solder into the board.
   - For the trailing leg of the dipole, make sure to attach it to the platform for strain relief. Don't let it hang by the solder joint.
   - Wind each leg onto a tube (weight the tubes FIRST). The ends get wound on first, leaving some the free end to solder to the board.
 
