@@ -115,7 +115,18 @@ panels are wired in parallel. There are no blocking diodes.
   - Wind each leg onto a tube (weight the tubes FIRST). The ends get wound on first, leaving some the free end to solder to the board.
     
   
-### assemble payload
+### Assembling The Payload
+
+I use a small rectangle of foam plate, just larger than the tracker or supercap package. use a strong piece of tape (Tyvek or Kapton), the same width as
+the foam. Adhere tape to one face of the foam and wrap it over the carbon fiber bar and onto the back of the foam. This will be the 'meat'
+of the payload 'sandwich'. The tracker is placed on one side with the long leads of the capacitor poked through the foam. The supercap package
+is attacked to the back side and the leads are soldered, positive to positive, negative to negative.
+
+<img width="300" height="383" alt="IMG_7272" src="https://github.com/user-attachments/assets/ec7d5745-eecf-4fb1-9e8d-37f45f886519" />
+<img width="300" height="370" alt="IMG_7274" src="https://github.com/user-attachments/assets/ab9ed1de-a6ff-47f5-94de-71118b412f50" />
+
+
+
 
 ### Weighing and Calculating Payload and Desired Lift
 
