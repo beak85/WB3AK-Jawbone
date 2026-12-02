@@ -1,4 +1,4 @@
-# Configuration
+# Configuration of the Tracker
 
 ### Installing Firmware
 - Download he pre-compiled firmware (JAWBONE.uf2) from the [build](https://github.com/beak85/WB3AK-Jawbone/tree/main/build) folder in this repository.
