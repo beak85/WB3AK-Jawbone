@@ -1,3 +1,17 @@
+# Parts List
+
+1 x Jawbone Balloon Tracker $25.00 (How to order page coming soon)
+1 x [Cymylar Party Baloon](https://www.amazon.com/Balloons-Transparent-Meteorogical-Birthday-Babyshower/dp/B0F28ZWPY6) $5.00
+2 x [PowerFilm MPT3.6-150 3.6V 100 mA Solar Module](https://www.californiapc.com/Portable-Solar-Chargers/PowerFilm-Classic-Application-Series/MPT3-6-150.html) @ $12.28 - Total: $24.50
+1 x [Tantalum Capacitor 22uF](https://www.amazon.com/dp/B0GC7GRN5R) - $1
+2 x [3V 5F Super Capacitor Winding Type](https://www.amazon.com/dp/B0D9D3KLXV) - $1.25 - $Total: 2.50
+2 x [TL431 TO-92 Positive Adjustable Voltage Regulator IC](https://www.amazon.com/dp/B083TQL5K8) - $0.08 (Pack of 100 @ $8.00)
+2 x 17 ft [32 AWG Magnet Wire](https://www.amazon.com/dp/B08N1FCMV9) $1.20 (1 lb roll @$33)
+1 x Short piece (48 mm) - [20 AWG Magnet Wire](https://www.amazon.com/dp/B08N1FCMV9) $.01 (1 lb roll @ $33) 
+4 x 6 in pieces of [26 AWG Magnet Wire](https://www.amazon.com/dp/B08N1FCMV9) $0.05 (1 lb roll @ $33) 
+1 x 20 ft [Braided Fishing Line](https://www.amazon.com/dp/B08RYN2XXN) $1.00 (150 yards roll @ $14)
+
+
 # Configuration of the Tracker
 
 ### Installing Firmware
