@@ -32,7 +32,9 @@
 <img width="671" height="355" alt="image" src="https://github.com/user-attachments/assets/26830313-3237-4183-94c1-f86505c14bdd" />
 
 
-### Assembling and Soldering the Tracker
+# Assembling and Soldering the Tracker
+
+### Intall the Capacitor
 
 PowerFilm (amorphous silicon) panels are high voltage, but low current. When the GPS switches on, or the booster draws a burst, 
 the board briefly wants more current than the panels can deliver. With only the panels feeding it, the input voltage will collapse 
@@ -80,7 +82,7 @@ source and data pins.
 <img width="378" height="584" alt="temp sensor" src="https://github.com/user-attachments/assets/73ac6dda-7aa1-4d9a-8648-e08526b02e94" />
 
 
-### Assembling The Payload
+# Assembling The Payload
 
 I use a small rectangle of foam plate, just larger than the tracker or supercap package. use a strong piece of tape (Tyvek or Kapton), the same width as
 the foam. Adhere tape to one face of the foam and wrap it over the carbon fiber bar and onto the back of the foam. This will be the 'meat'
@@ -132,10 +134,15 @@ carbon fiber rod too.
 - Use small wire to solder the positive buses of the panels together then to the positive side of the board/supercap connection.
 - Use the same wire to solder the negative buses of the panels together then to the negative side of the board/supercap connection.
 
+- Tie the support line to the payload
+- Solder the each antenna wire to an RF output pad on the tracker.
+  - Make sure to fasten the wires to the payload (a small piece of tape) and that there is a bit of slack so they don't stress the solder connection.
+
+# Preparing the Balloon
 
 ### Weighing and Calculating Payload and Desired Lift
 
-  - Weigh everything in the payload.
+  - Weigh everything in the assembled payload.
   - Subtract the weight of the tubes.
   - add ~7 grams of free lift - this is the target net lift for your balloon.
 
