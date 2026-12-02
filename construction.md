@@ -3,6 +3,7 @@
 A total balloon build in this configuration can be launched for about $60. There are more inexpensive ways to do this! Using  Polycrystalline
 Solar Panels can save at least $20, but the are very fragile and difficult to solder without breaking. This is a configuration I use with
 my students because it is easier to build successfully. We have had the payload be bouncing across the ground at launch and they still worked fine.
+This configuration also works well at the low solar angles that occur during the school year.
 
 You may have some of the wire and other supplies on hand. Most of the items in that section will last for many, many flights and are useful
 for other projects too. The capacitor sizes aren't super-critical. You could go slightly larger or smaller capacitance ratings and be OK, but keep the 
